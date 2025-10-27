@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plano de Estudos - Guia Aluno</title>
+  <link rel="stylesheet" href="./styles/plano-estudos.css">
+</head>
+<body>
+  <div class="site-container">
+    <!-- HEADER -->
+    <header class="header">
+      <a href="../index.html" class="btn">Voltar</a>
+      <div class="logo">
+        <img src="./assets/logo.png" alt="Logo">
+        <span class="titulo-logo">Plano de Estudos</span>
+      </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="main">
+      <section class="recomendados">
+        <p style="text-align:center; margin-bottom: 30px; color:#ffa0a0;">
+          Clique em uma tarefa para editar, adicione novas ou remova o que quiser!
+        </p>
+
+        <div class="sites-grid plano-grid">
+          <!-- Gerando cards para cada dia da semana -->
+          <div class="site-card" data-dia="Segunda-feira">
+            <h3>Segunda-feira</h3>
+            <ul class="tarefas"></ul>
+            <input type="text" class="nova-tarefa" placeholder="Nova tarefa">
+            <button class="add-btn">Adicionar</button>
+          </div>
+
+          <div class="site-card" data-dia="Terça-feira">
+            <h3>Terça-feira</h3>
+            <ul class="tarefas"></ul>
+            <input type="text" class="nova-tarefa" placeholder="Nova tarefa">
+            <button class="add-btn">Adicionar</button>
+          </div>
+
+          <div class="site-card" data-dia="Quarta-feira">
+            <h3>Quarta-feira</h3>
+            <ul class="tarefas"></ul>
+            <input type="text" class="nova-tarefa" placeholder="Nova tarefa">
+            <button class="add-btn">Adicionar</button>
+          </div>
+
+          <div class="site-card" data-dia="Quinta-feira">
+            <h3>Quinta-feira</h3>
+            <ul class="tarefas"></ul>
+            <input type="text" class="nova-tarefa" placeholder="Nova tarefa">
+            <button class="add-btn">Adicionar</button>
+          </div>
+
+          <div class="site-card" data-dia="Sexta-feira">
+            <h3>Sexta-feira</h3>
+            <ul class="tarefas"></ul>
+            <input type="text" class="nova-tarefa" placeholder="Nova tarefa">
+            <button class="add-btn">Adicionar</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      &copy; 2025 Guia Aluno. Todos os direitos reservados.
+      <div class="aviso">Organize seus estudos e conquiste suas metas!</div>
+    </footer>
+  </div>
+
+  <script src="./public/scripts/planodeestudos.js"></script>
+</body>
+</html>

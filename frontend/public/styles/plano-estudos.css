@@ -1,0 +1,239 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== BASE ===== */
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: url('https://www.transparenttextures.com/patterns/cubes.png'),
+              linear-gradient(to bottom right, #1a0000, #330000);
+  background-attachment: fixed;
+  color: #ffa0a0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ===== SITE CONTAINER ===== */
+.site-container {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* ===== HEADER ===== */
+.header {
+  width: 100%;
+  position: relative;
+  background: linear-gradient(145deg, rgba(30,0,0,0.9), rgba(60,0,0,0.9));
+  padding: 25px 20px;
+  border-bottom: 2px solid #ff0040;
+  border-radius: 0 0 25px 25px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 6px 25px rgba(255, 0, 64, 0.2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.header .btn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: linear-gradient(135deg, #ff4040, #cc2020);
+  color: #1a0000;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(255,0,64,0.25);
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.header .btn:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 6px 20px rgba(255,0,64,0.5);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo img {
+  height: 50px;
+  filter: drop-shadow(0 0 10px rgba(255,0,64,0.5));
+}
+
+.titulo-logo {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  background: linear-gradient(90deg, #ff4040, #cc2020, #ff4040);
+  background-clip: text;
+  color: transparent;
+  animation: brilhoTexto 3s infinite linear;
+}
+
+@keyframes brilhoTexto {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+/* ===== MAIN ===== */
+.main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  flex-direction: column;
+}
+
+/* ===== TEXTOS EXPLICATIVOS ===== */
+.recomendados p {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 40px auto;
+  font-size: 18px;
+  color: #ffb0b0;
+  background: rgba(50,0,0,0.7);
+  padding: 20px 25px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255,0,64,0.4);
+  text-shadow: 0 0 8px rgba(255,0,64,0.5);
+  line-height: 1.6;
+  transition: all 0.3s ease;
+}
+
+.recomendados p:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 30px rgba(255,0,64,0.6);
+}
+
+/* ===== GRID DE CARDS ===== */
+.sites-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  justify-items: center;
+}
+
+.site-card {
+  background: rgba(50,0,0,0.85);
+  border-radius: 20px;
+  padding: 25px;
+  width: 100%;
+  max-width: 250px;
+  box-shadow: 0 6px 20px rgba(255,0,64,0.3);
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.site-card h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #ff8080;
+  text-shadow: 0 0 5px rgba(255,0,64,0.5);
+}
+
+.tarefas li {
+  list-style: none;
+  text-align: left;
+  color: #ffa0a0;
+  margin-bottom: 8px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: rgba(255,64,64,0.05);
+  position: relative;
+  cursor: text;
+  transition: all 0.2s ease;
+}
+
+.tarefas li:hover {
+  background: rgba(255,64,64,0.15);
+}
+
+.tarefas li .remover {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #ff2020;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.nova-tarefa {
+  margin-top: 10px;
+  padding: 6px 10px;
+  width: calc(100% - 20px);
+  border-radius: 8px;
+  border: none;
+}
+
+.add-btn {
+  margin-top: 5px;
+  padding: 6px 10px;
+  width: 100%;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg,#ff4040,#cc2020);
+  color: #1a0000;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.add-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(255,0,64,0.5);
+}
+
+.site-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(255,0,64,0.6);
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  width: 100%;
+  text-align: center;
+  padding: 25px 20px;
+  background: rgba(50,0,0,0.95);
+  border-top: 2px solid #ff0040;
+  font-size: 14px;
+  margin-top: auto;
+  color: #ffa0a0;
+}
+
+.footer .aviso {
+  margin-top: 8px;
+  color: #ff66a0;
+}
+
+/* ===== RESPONSIVIDADE ===== */
+@media (max-width:768px){
+  .titulo-logo{font-size:24px;}
+  .logo img{height:45px;}
+  .main{padding:20px;}
+}
+
+@media (max-width:480px){
+  .btn{padding:10px 20px;font-size:14px;}
+  .site-card{padding:20px;}
+  .nova-tarefa{width:calc(100% - 16px);}
+}

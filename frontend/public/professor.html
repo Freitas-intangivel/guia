@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Área do Professor</title>
+  <link rel="stylesheet" href="./styles/style.css" />
+  <style>
+    .tabs {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .tab-button {
+      padding: 10px 20px;
+      border: none;
+      background: #f0f0f0;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    .tab-button.active {
+      background: #007bff;
+      color: white;
+    }
+    .tab-content {
+      display: none;
+    }
+    .tab-content.active {
+      display: block;
+    }
+    .oportunidade-item {
+      border: 1px solid #ddd;
+      margin: 10px 0;
+      padding: 15px;
+      border-radius: 5px;
+    }
+    .oportunidade-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .candidatos-lista {
+      margin-top: 15px;
+      padding-top: 15px;
+      border-top: 1px solid #eee;
+    }
+    .candidato-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px;
+      margin: 5px 0;
+      background: #000000;
+      border-radius: 4px;
+    }
+    .ver-perfil-btn {
+      padding: 5px 10px;
+      background: #28a745;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">
+      <img src="https://cdn-icons-png.flaticon.com/512/3135/3135810.png" alt="Professor">
+      <h1 class="titulo-logo">Painel do Professor</h1>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="tabs">
+      <button class="tab-button active" data-tab="criar">Criar Curso</button>
+      <button class="tab-button" data-tab="visualizar">Visualizar Cursos e Candidatos</button>
+    </div>
+
+    <div id="criar" class="tab-content active">
+      <div class="card">
+        <h3>Criar Novo Curso</h3>
+          <form id="form-curso">
+            <input type="text" id="titulo" placeholder="Título do curso" required />
+            <textarea id="descricao" placeholder="Descrição do curso" required></textarea>
+            <input type="date" id="data" required />
+            <select id="cidade" required>
+              <option value="">Selecione a cidade</option>
+            </select>
+            <input type="text" id="beneficios" placeholder="Benefícios" />
+            <button type="submit" class="btn">Criar Curso</button>
+          </form>
+      </div>
+    </div>
+
+    <div id="visualizar" class="tab-content">
+      <div class="card">
+        <h3>Meus Cursos e Candidatos</h3>
+        <div id="lista-oportunidades"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Plataforma de Oportunidades — Área do Professor</p>
+  </footer>
+
+  <script src="./scripts/professor.js"></script>
+</body>
+</html>

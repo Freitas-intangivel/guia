@@ -1,0 +1,269 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== BASE ===== */
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: url('https://www.transparenttextures.com/patterns/cubes.png'),
+              linear-gradient(to bottom right, #1a0018, #310033);
+  background-attachment: fixed;
+  color: #ffa0ff; /* texto verde claro sobre fundo escuro */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* garante que o body ocupe toda a tela */
+}
+
+/* ===== SITE CONTAINER ===== */
+.site-container {
+  display: flex;
+  flex-direction: column;
+  flex: 1; /* faz o container ocupar toda altura disponível */
+}
+
+/* ===== HEADER ===== */
+.header {
+  width: 100%;
+  position: relative;
+  background: linear-gradient(145deg, rgba(30, 0, 29, 0.9), rgba(58, 0, 60, 0.9));
+  padding: 25px 20px;
+  border-bottom: 2px solid #f700ff;
+  border-radius: 0 0 25px 25px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 6px 25px rgba(225, 0, 255, 0.2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* BOTÃO VOLTAR */
+.header .btn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: linear-gradient(135deg, #aa00ff, #6600cc);
+  color: #1a001a;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(170, 0, 255, 0.25);
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.header .btn:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 6px 20px rgba(170, 0, 255, 0.5);
+}
+
+/* LOGO + TÍTULO CENTRAL */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo img {
+  height: 50px;
+  filter: drop-shadow(0 0 10px rgba(170, 0, 255, 0.5));
+}
+
+.titulo-logo {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  background: linear-gradient(90deg, #aa00ff, #6600cc, #aa00ff);
+  background-clip: text;
+  color: transparent;
+  animation: brilhoTexto 3s infinite linear;
+}
+
+@keyframes brilhoTexto {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+/* ===== MAIN ===== */
+.main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  flex-direction: column;
+}
+
+/* ===== CALCULADORA ===== */
+.calculator-container {
+  background: rgba(50, 0, 50, 0.85);
+  border-radius: 20px;
+  padding: 30px;
+  max-width: 600px;
+  width: 100%;
+  margin: 0 auto;
+  box-shadow: 0 6px 25px rgba(170, 0, 255, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+.calculator-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  background: linear-gradient(90deg, #aa00ff, #6600cc, #aa00ff);
+  background-clip: text;
+  color: transparent;
+  animation: brilhoTexto 3s infinite linear;
+}
+
+/* ===== INPUTS ===== */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.input-group input {
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #aa00ff;
+  background: rgba(30, 0, 30, 0.7);
+  color: #d8a0ff;
+  font-size: 16px;
+  outline: none;
+  box-shadow: inset 0 2px 6px rgba(170, 0, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+  border-color: #aa00ff;
+  box-shadow: 0 0 10px rgba(170, 0, 255, 0.6);
+  background: rgba(40, 0, 40, 0.8);
+}
+
+/* ===== BOTÕES ADICIONAR/REMOVER ===== */
+.actions {
+  margin: 20px 0;
+  display: flex;
+  gap: 10px;
+}
+
+.btn-action {
+  padding: 10px 18px;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  color: #1a001a;
+  transition: all 0.3s ease;
+}
+
+.btn-add {
+  background: linear-gradient(135deg, #9828a7, #871978);
+}
+
+.btn-add:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 6px 20px rgb(255, 0, 221);
+}
+
+.btn-remove {
+  background: linear-gradient(135deg, #dc35d4, #ab2ab0);
+}
+
+.btn-remove:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 6px 20px rgb(140, 0, 255);
+}
+
+/* BOTÃO CALCULAR */
+.calculator-form .btn {
+  display: block;
+  margin: 20px auto 10px auto;
+  padding: 12px 25px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #aa00ff, #6600cc);
+  color: #1a001a;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.calculator-form .btn:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 6px 20px rgba(170, 0, 255, 0.5);
+}
+
+/* RESULTADO */
+.result {
+  text-align: center;
+  font-size: 20px;
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  width: 100%;
+  text-align: center;
+  padding: 25px 20px;
+  background: rgba(50, 0, 50, 0.95);
+  border-top: 2px solid #aa00ff;
+  font-size: 14px;
+  margin-top: auto;
+  color: #d8a0ff;
+}
+
+.footer .aviso {
+  margin-top: 8px;
+  color: #cc99ff;
+}
+
+/* ===== RESPONSIVIDADE ===== */
+@media (max-width: 768px) {
+  .titulo-logo {
+    font-size: 24px;
+  }
+
+  .logo img {
+    height: 45px;
+  }
+
+  .main {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .btn-back-top,
+  .calculator-form .btn,
+  .btn-action {
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+
+  .calculator-container h2 {
+    font-size: 24px;
+  }
+
+  .input-group input {
+    font-size: 14px;
+    padding: 8px;
+  }
+}

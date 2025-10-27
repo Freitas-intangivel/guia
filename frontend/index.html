@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GUIA ALUNO - HOME</title>
+  <link rel="icon" href="./public/assets/logo ALTERNATIVE.png" type="image/png" />
+  <link rel="stylesheet" href="./public/styles/style.css" />
+  <!-- Fontes -->
+  <link href="https://fonts.cdnfonts.com/css/impact" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- SIDEBAR -->
+  <div class="sidebar" id="sidebar">
+    <button class="close-btn" onclick="toggleSidebar()">×</button>
+    <ul>
+      <li><a href="./public/profile.html">Perfil</a></li>
+      <li><a href="index.html">Suporte</a></li>
+      <li><a href="../frontend/public/patches.html">Registros de atualização</a></li>
+      <li><a href="../frontend/public/planodeestudos.html">Gerador de planos de estudo</a></li>
+    </ul>
+  </div>
+
+  <!-- NOTIFICAÇÕES LATERAIS -->
+  <div class="notifications" id="notifications">
+    <h3>Notificações</h3>
+    <ul>
+      <li>Você tem 3 novos relatórios.</li>
+      <li>Atualização do sistema disponível.</li>
+      <li>Usuário João se cadastrou.</li>
+    </ul>
+  </div>
+
+  <!-- HEADER MELHORADO -->
+  <header class="header">
+    <div class="logo">
+      <img src="./public/assets/logo.png" alt="Logo" />
+      <h1 class="titulo-logo">Guia Aluno</h1>
+    </div>
+
+    <div class="header-icons">
+      <button class="icon-btn" onclick="toggleSidebar()">☰</button>
+    </div>
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main class="main">
+    <section class="hero">
+      <h2 class="titulo-hero">Bem-vindo, Aluno!</h2>
+      <p>Seu painel de controle profissional estudantil está pronto para brilhar.</p>
+      <a href="../frontend/public/indexredac.html" class="btn">Recomendações de Cursos</a>
+      <a href="../frontend/public/indexempregos.html" class="btn">Ver propostas de emprego</a>
+      <a href="../frontend/public/calculadora.html" class="btn">Calculadora de média</a>
+    </section>
+
+    <section class="cards">
+      <div class="card">
+        <h3>Ver Redações para estudar</h3>
+        <p>Disponibilizamos exemplos de redações nota mil para que possa se inspirar para realizar a sua</p>
+      </div>
+      <div class="card">
+        <h3>Ver propostas de emprego</h3>
+        <p>Procuramos os melhores sites de vagas de emprego para te guiar.</p>
+      </div>
+    </section>
+
+    <div style="text-align:center; margin: 40px 0;">
+      <button class="btn" onclick="toggleNotificacoesGrandes()">!!!Avisos de cursos e provas!!!</button>
+    </div>
+
+    <section class="noticias-section" id="noticiasSection">
+      <h2>Notificações Recentes</h2>
+
+      <div class="noti-grande">
+        <div class="titulo">📢 Atualização do Sistema</div>
+        <div>Nova versão disponível com melhorias de desempenho e segurança.</div>
+        <div class="hora">há 10 minutos</div>
+      </div>
+
+      <div class="noti-grande">
+        <div class="titulo">🎓 Novo Curso</div>
+        <div>Curso de Inteligência Artificial foi adicionado à plataforma.</div>
+        <div class="hora">há 1 hora</div>
+      </div>
+
+      <div class="noti-grande">
+        <div class="titulo">👥 Novo usuário</div>
+        <div>Mariana acaba de se cadastrar. Dê as boas-vindas!</div>
+        <div class="hora">há 2 horas</div>
+      </div>
+
+      <div class="noti-grande">
+        <div class="titulo">⚡ Relatório pronto</div>
+        <div>Seu relatório semanal está disponível para visualização.</div>
+        <div class="hora">ontem</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 Guia Aluno. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="./public/scripts/index.js"></script>
+  </script>
+</body>
+</html>

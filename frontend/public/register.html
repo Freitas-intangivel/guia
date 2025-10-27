@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plataforma Oportunidades — Registro</title>
+  <link rel="stylesheet" href="./styles/login.css">
+</head>
+<body>
+  <main class="login-wrap">
+    <div class="brand">
+      <h1>Plataforma de Oportunidades</h1>
+      <p>Crie sua conta para começar.</p>
+    </div>
+
+    <form id="registerForm">
+  <div class="field">
+    <label for="nome">Nome</label>
+    <input type="text" id="nome" required>
+  </div>
+  
+  <div class="field">  
+    <label for="email">Email</label>
+    <input type="email" id="email" required>
+  </div>
+
+  <div class="field">
+    <label for="senha">Senha</label> 
+    <input type="password" id="senha" required>
+  </div>
+
+  <div class="field">
+    <label for="tipo">Tipo de Usuário</label>
+    <select id="tipo" required>
+      <option value="aluno">Aluno</option>
+      <option value="professor">Professor</option>
+      <option value="empresa">Empresa</option>
+    </select>
+  </div>
+  <div class="actions">
+    <button class="btn-prim" type="submit">Registrar</button>
+    <button class="btn-sec" type="button" onclick="location.href='./login.html'">Já Tenho Conta</button>
+  </div>
+
+</form>
+
+<script src="./scripts/register.js"></script>
+</body>
+</html>
